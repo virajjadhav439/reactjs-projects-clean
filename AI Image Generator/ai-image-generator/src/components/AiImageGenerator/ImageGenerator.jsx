@@ -2,7 +2,7 @@ import React, { useRef, useState } from "react";
 import "./ImageGenerator.css";
 import default_image from "../Assests/default_image.svg";
 
-const GEMINI_API_KEY = "AIzaSyCDklP19ML9UAvx5hbEnYCosM1LXKyUz1o"; // ⚠️ practice only
+const GEMINI_API_KEY = import.meta.env.VITE_GEMINI_API_KEY; // ⚠️ practice only
 
 const ImageGenerator = () => {
   const [image_url, setImage_url] = useState("/");
