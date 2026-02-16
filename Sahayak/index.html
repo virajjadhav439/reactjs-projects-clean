@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sahayak</title>
+    
+    <!-- 1. The Tailwind CDN Script -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          primary: '#2563eb',
+          secondary: '#1e40af',
+          accent: '#60a5fa',
+          'brand-text': '#1f2937',
+          light: '#f3f4f6',
+          'brand-gray': '#6b7280',
+          success: '#059669',
+          error: 'rgb(255, 79, 48)',
+        },
+      },
+    },
+  }
+</script>
+    
+    <!-- 
+      2. NEW: This is the critical fix.
+      This script tells the CDN to use your custom theme.
+    -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            // All your custom colors
+            colors: {
+              'primary': '#2563eb',
+              'secondary': '#1e40af',
+              'accent': '#60a5fa',
+              'brand-text': '#1f2937',
+              'light': '#f3f4f6',
+              'brand-gray': '#6b7280',
+              'success': '#059669',
+              'error': 'rgb(255, 79, 48)',
+            },
+            // This is the font fix
+            fontFamily: {
+              sans: ['"Segoe UI"', 'system-ui', 'sans-serif'],
+            },
+          }
+        }
+      }
+    </script>
+    
+  </head>
+  <body class="font-sans"> <!-- We apply the new default font here -->
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

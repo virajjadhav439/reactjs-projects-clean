@@ -1,0 +1,43 @@
+[00:00:00] - Introduction & Project Overview
+
+[00:04:35] - Booking Process and Success
+
+[00:06:00] - Admin Dashboard Overview
+
+[00:08:05] - Frontend: Project Setup
+
+[00:12:25] - Cleaning Up Default Files & Initial Setup
+step1 : install required modules 
+
+[00:16:58] - Frontend: Folder Structure and Pages
+step: create all the pages and footer and navbar(header)
+[00:20:33] - Frontend: Routing Setup
+[00:29:13] - Styling: CSS & Tailwind Integration
+[00:34:07] - Homepage UI: Navbar, Hero & Featured Section
+[00:48:16] - Authentication: Integrating Clerk
+[01:05:20] - Homepage: Hero, Featured, Trailer, and Footer
+[01:48:04] - Movies and Favorites Pages
+[01:56:14] - Movie Details Page: Structure & Features
+[02:38:20] - Seat Layout and Booking Process
+[03:06:40] - My Bookings Page & User History
+[03:21:55] - Admin Interface: Dashboard and CRUD Pages
+[03:49:08] - Admin Pages: Booking/View Logic
+[04:01:06] - Add Show: Fetch Movies, Select/Showtimes
+[04:15:34] - Backend: Node/Express Server Setup
+[04:31:07] - Backend: Models, Controllers & API Routes
+[04:53:06] - Movies, Shows, Bookings: Backend Endpoints
+[07:01:20] - Frontend: Connecting React to Backend & Using APIs
+[07:29:13] - Frontend: Integrating Real Backend Data
+[07:45:58] - Admin Dashboard: Data from Backend
+[07:57:13] - User Features: Favorite Movies, Bookings, and Navigation
+[08:15:11] - My Bookings: Connecting to Real Database
+[08:20:18] - Booking Flow: Choose Seats, Select & Pay
+[08:40:00] - Stripe Integration: Adding Payments
+[08:58:28] - Stripe Webhooks: Confirming Payment Status
+[09:11:53] - Deployment: Updating Environment & Redeploying Backend
+[09:16:09] - My Bookings: Completing Payment & Manual Links
+[09:19:02] - Booking Expiration & Seat Release Logic
+[09:35:45] - Email Notifications: Confirmation & Reminders
+[10:15:37] - Deployment: Final Re-Deploy & Production Checks
+[10:24:07] - Testing Mails & Admin Notifications
+[10:25:06] - Conclusion & Wrap-Up
